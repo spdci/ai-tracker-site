@@ -1,0 +1,752 @@
+{
+	"ref_capabilities": [
+		{
+			"capability": "Prediction (including forecasting)",
+			"sort_order": 1
+		},
+		{
+			"capability": "Classification",
+			"sort_order": 2
+		},
+		{
+			"capability": "Clustering (similarity and grouping)",
+			"sort_order": 3
+		},
+		{
+			"capability": "Anomaly and change detection",
+			"sort_order": 4
+		},
+		{
+			"capability": "Perception and extraction from unstructured inputs",
+			"sort_order": 5
+		},
+		{
+			"capability": "Ranking and decision systems",
+			"sort_order": 6
+		},
+		{
+			"capability": "LLMs for content creation, transformation and modality conversion",
+			"sort_order": 7
+		},
+		{
+			"capability": "Synthetic dataset generation",
+			"sort_order": 8
+		}
+	],
+	"ref_use_cases": [
+		{
+			"use_case": "Vulnerability, needs and risk assessment, including predictive analytics",
+			"sort_order": 1
+		},
+		{
+			"use_case": "Trend and shock forecasting",
+			"sort_order": 2
+		},
+		{
+			"use_case": "Identification, verification and record linkage",
+			"sort_order": 3
+		},
+		{
+			"use_case": "Decision support for eligibility and benefits",
+			"sort_order": 4
+		},
+		{
+			"use_case": "Data quality and anomaly detection",
+			"sort_order": 5
+		},
+		{
+			"use_case": "User communication and interaction",
+			"sort_order": 6
+		},
+		{
+			"use_case": "Matching and recommendation",
+			"sort_order": 7
+		},
+		{
+			"use_case": "Operational and process automation",
+			"sort_order": 8
+		},
+		{
+			"use_case": "Compliance and integrity",
+			"sort_order": 9
+		},
+		{
+			"use_case": "Policy analysis, learning and M&E",
+			"sort_order": 10
+		}
+	],
+	"ref_deployment_statuses": [
+		{
+			"status": "Concept / Exploration Phase",
+			"sort_order": 1
+		},
+		{
+			"status": "Design & Development Phase",
+			"sort_order": 2
+		},
+		{
+			"status": "Pilot / Controlled Trial Phase",
+			"sort_order": 3
+		},
+		{
+			"status": "Operational Deployment (Limited Rollout)",
+			"sort_order": 4
+		},
+		{
+			"status": "Full Production Deployment",
+			"sort_order": 5
+		},
+		{
+			"status": "Scaled & Institutionalised",
+			"sort_order": 6
+		},
+		{
+			"status": "Suspended / Halted",
+			"sort_order": 7
+		}
+	],
+	"ref_sp_functions": [
+		{
+			"sp_level": "Policy",
+			"sp_function": "Legal and policy frameworks",
+			"sort_order": 1
+		},
+		{
+			"sp_level": "Policy",
+			"sp_function": "Financing",
+			"sort_order": 2
+		},
+		{
+			"sp_level": "Policy",
+			"sp_function": "Coordination and governance + Technical and functional capacities",
+			"sort_order": 3
+		},
+		{
+			"sp_level": "Programme design",
+			"sp_function": "Benefits and service package",
+			"sort_order": 4
+		},
+		{
+			"sp_level": "Programme design",
+			"sp_function": "Eligibility criteria and qualifying conditions",
+			"sort_order": 5
+		},
+		{
+			"sp_level": "Programme design",
+			"sp_function": "Level, value, frequency and duration of support",
+			"sort_order": 6
+		},
+		{
+			"sp_level": "Implementation/delivery chain",
+			"sp_function": "Outreach/communications/sensitisation",
+			"sort_order": 7
+		},
+		{
+			"sp_level": "Implementation/delivery chain",
+			"sp_function": "Registration",
+			"sort_order": 8
+		},
+		{
+			"sp_level": "Implementation/delivery chain",
+			"sp_function": "Monitoring and evaluation",
+			"sort_order": 16
+		},
+		{
+			"sp_level": "Implementation/delivery chain",
+			"sp_function": "Case management",
+			"sort_order": 15
+		},
+		{
+			"sp_level": "Implementation/delivery chain",
+			"sp_function": "Accountability mechanisms",
+			"sort_order": 14
+		},
+		{
+			"sp_level": "Implementation/delivery chain",
+			"sp_function": "Profiling, job matching and support services",
+			"sort_order": 13
+		},
+		{
+			"sp_level": "Implementation/delivery chain",
+			"sp_function": "Provision of payments/services",
+			"sort_order": 12
+		},
+		{
+			"sp_level": "Implementation/delivery chain",
+			"sp_function": "Management of contributions and withdrawals",
+			"sort_order": 11
+		},
+		{
+			"sp_level": "Implementation/delivery chain",
+			"sp_function": "Assessment of needs/conditions",
+			"sort_order": 9
+		},
+		{
+			"sp_level": "Implementation/delivery chain",
+			"sp_function": "Eligibility and enrolment decisions",
+			"sort_order": 10
+		}
+	],
+	"ref_delivery_chain_map": [
+		{
+			"sp_function": "Outreach/communications/sensitisation",
+			"delivery_chain": "Assess",
+			"sort_order": 1
+		},
+		{
+			"sp_function": "Registration",
+			"delivery_chain": "Assess",
+			"sort_order": 1
+		},
+		{
+			"sp_function": "Management of contributions and withdrawals",
+			"delivery_chain": "Provide",
+			"sort_order": 3
+		},
+		{
+			"sp_function": "Provision of payments/services",
+			"delivery_chain": "Provide",
+			"sort_order": 3
+		},
+		{
+			"sp_function": "Profiling, job matching and support services",
+			"delivery_chain": "Provide",
+			"sort_order": 3
+		},
+		{
+			"sp_function": "Accountability mechanisms",
+			"delivery_chain": "Manage",
+			"sort_order": 4
+		},
+		{
+			"sp_function": "Case management",
+			"delivery_chain": "Manage",
+			"sort_order": 4
+		},
+		{
+			"sp_function": "Monitoring and evaluation",
+			"delivery_chain": "Manage",
+			"sort_order": 4
+		},
+		{
+			"sp_function": "Outreach/communications/sensitisation",
+			"delivery_chain": "Provide",
+			"sort_order": 3
+		},
+		{
+			"sp_function": "Assessment of needs/conditions",
+			"delivery_chain": "Assess",
+			"sort_order": 1
+		},
+		{
+			"sp_function": "Eligibility and enrolment decisions",
+			"delivery_chain": "Enrol",
+			"sort_order": 2
+		}
+	],
+	"wb_regions": [
+		{
+			"code": "EAS",
+			"name": "East Asia & Pacific",
+			"wb_id": 1,
+			"iso2_code": null,
+			"sort_order": 1
+		},
+		{
+			"code": "ECS",
+			"name": "Europe & Central Asia",
+			"wb_id": 2,
+			"iso2_code": null,
+			"sort_order": 2
+		},
+		{
+			"code": "LCN",
+			"name": "Latin America & Caribbean ",
+			"wb_id": 3,
+			"iso2_code": null,
+			"sort_order": 3
+		},
+		{
+			"code": "MEA",
+			"name": "Middle East, North Africa, Afghanistan & Pakistan",
+			"wb_id": 4,
+			"iso2_code": null,
+			"sort_order": 4
+		},
+		{
+			"code": "NAC",
+			"name": "North America",
+			"wb_id": 6,
+			"iso2_code": null,
+			"sort_order": 5
+		},
+		{
+			"code": "SAS",
+			"name": "South Asia",
+			"wb_id": 8,
+			"iso2_code": null,
+			"sort_order": 6
+		},
+		{
+			"code": "SSF",
+			"name": "Sub-Saharan Africa ",
+			"wb_id": 9,
+			"iso2_code": null,
+			"sort_order": 7
+		}
+	],
+	"wb_income_levels": [
+		{
+			"code": "LIC",
+			"name": "Low income",
+			"iso2_code": "XM",
+			"gni_threshold_low": null,
+			"gni_threshold_high": null,
+			"sort_order": 1
+		},
+		{
+			"code": "LMC",
+			"name": "Lower middle income",
+			"iso2_code": "XN",
+			"gni_threshold_low": null,
+			"gni_threshold_high": null,
+			"sort_order": 2
+		},
+		{
+			"code": "UMC",
+			"name": "Upper middle income",
+			"iso2_code": "XT",
+			"gni_threshold_low": null,
+			"gni_threshold_high": null,
+			"sort_order": 3
+		},
+		{
+			"code": "HIC",
+			"name": "High income",
+			"iso2_code": "XD",
+			"gni_threshold_low": null,
+			"gni_threshold_high": null,
+			"sort_order": 4
+		},
+		{
+			"code": "LMY",
+			"name": "Low & middle income",
+			"iso2_code": "XO",
+			"gni_threshold_low": null,
+			"gni_threshold_high": null,
+			"sort_order": 5
+		},
+		{
+			"code": "MIC",
+			"name": "Middle income",
+			"iso2_code": "XP",
+			"gni_threshold_low": null,
+			"gni_threshold_high": null,
+			"sort_order": 6
+		},
+		{
+			"code": "INX",
+			"name": "Not classified",
+			"iso2_code": "XY",
+			"gni_threshold_low": null,
+			"gni_threshold_high": null,
+			"sort_order": 7
+		}
+	],
+	"wb_lending_categories": [
+		{
+			"code": "IBD",
+			"name": "IBRD",
+			"iso2_code": "XF",
+			"description": null
+		},
+		{
+			"code": "IDB",
+			"name": "Blend",
+			"iso2_code": "XH",
+			"description": null
+		},
+		{
+			"code": "IDX",
+			"name": "IDA",
+			"iso2_code": "XI",
+			"description": null
+		},
+		{
+			"code": "LNX",
+			"name": "Not classified",
+			"iso2_code": "XX",
+			"description": null
+		}
+	],
+	"wiki_terms": [
+		{
+			"id": 2,
+			"term": "Deep Learning",
+			"slug": "deep-learning",
+			"definition": "A subset of machine learning using artificial neural networks with multiple layers to model complex patterns in data.",
+			"extended_content": "Deep learning excels at processing unstructured data like images, text, and speech. In social protection contexts, it powers:\n- Document verification (reading IDs, forms)\n- Facial recognition for identity verification\n- Natural language processing for chatbots\n- Satellite imagery analysis for poverty mapping\n\nDeep learning typically requires large amounts of training data and computational resources.",
+			"category": "ai_technique",
+			"synonyms": [
+				"DL",
+				"Deep Neural Networks"
+			],
+			"related_terms": [
+				"machine-learning",
+				"neural-network",
+				"computer-vision",
+				"nlp"
+			]
+		},
+		{
+			"id": 3,
+			"term": "Neural Network",
+			"slug": "neural-network",
+			"definition": "A computing system inspired by biological neural networks, consisting of interconnected nodes that process information.",
+			"extended_content": "Neural networks form the foundation of deep learning. They consist of:\n- **Input layer**: Receives raw data\n- **Hidden layers**: Process and transform data\n- **Output layer**: Produces predictions\n\nCommon architectures in social protection:\n- Feedforward networks for tabular data prediction\n- Convolutional Neural Networks (CNNs) for image processing\n- Recurrent Neural Networks (RNNs) for sequential data",
+			"category": "ai_technique",
+			"synonyms": [
+				"ANN",
+				"Artificial Neural Network"
+			],
+			"related_terms": [
+				"deep-learning",
+				"machine-learning"
+			]
+		},
+		{
+			"id": 4,
+			"term": "Random Forest",
+			"slug": "random-forest",
+			"definition": "An ensemble machine learning method that constructs multiple decision trees and outputs the average prediction.",
+			"extended_content": "Random forests are popular in social protection applications because they:\n- Handle mixed data types well (common in household surveys)\n- Are relatively interpretable compared to deep learning\n- Resist overfitting\n- Provide feature importance rankings\n\nCommonly used for Proxy Means Test (PMT) models and eligibility scoring.",
+			"category": "ai_technique",
+			"synonyms": [
+				"RF",
+				"Random Decision Forest"
+			],
+			"related_terms": [
+				"machine-learning",
+				"decision-tree",
+				"gradient-boosting"
+			]
+		},
+		{
+			"id": 5,
+			"term": "Gradient Boosting",
+			"slug": "gradient-boosting",
+			"definition": "An ensemble machine learning technique that builds models sequentially, with each new model correcting errors from previous ones.",
+			"extended_content": "Popular implementations include XGBoost, LightGBM, and CatBoost. Used in social protection for:\n- High-accuracy poverty prediction\n- Fraud detection\n- Risk scoring\n\nOften achieves state-of-the-art performance on tabular data like household surveys.",
+			"category": "ai_technique",
+			"synonyms": [
+				"GBM",
+				"Gradient Boosted Trees"
+			],
+			"related_terms": [
+				"machine-learning",
+				"random-forest",
+				"xgboost"
+			]
+		},
+		{
+			"id": 6,
+			"term": "Natural Language Processing",
+			"slug": "nlp",
+			"definition": "AI techniques for understanding, interpreting, and generating human language.",
+			"extended_content": "NLP enables machines to process text and speech. Applications in social protection include:\n\n- **Chatbots**: Answering beneficiary queries 24/7\n- **Document processing**: Extracting information from forms and applications\n- **Sentiment analysis**: Analyzing feedback and complaints\n- **Translation**: Making services accessible in multiple languages\n\nModern NLP is powered by large language models (LLMs) and transformer architectures.",
+			"category": "ai_technique",
+			"synonyms": [
+				"NLP",
+				"Computational Linguistics"
+			],
+			"related_terms": [
+				"chatbot",
+				"large-language-model",
+				"deep-learning"
+			]
+		},
+		{
+			"id": 7,
+			"term": "Computer Vision",
+			"slug": "computer-vision",
+			"definition": "AI field enabling computers to interpret and understand visual information from images or video.",
+			"extended_content": "Computer vision applications in social protection:\n\n- **Identity verification**: Facial recognition, fingerprint matching\n- **Document verification**: Reading IDs, scanning forms\n- **Asset verification**: Analyzing satellite imagery for housing/land\n- **Biometric enrollment**: Capturing and processing biometric data\n\nRaises significant privacy and consent considerations.",
+			"category": "ai_technique",
+			"synonyms": [
+				"CV",
+				"Image Recognition"
+			],
+			"related_terms": [
+				"deep-learning",
+				"facial-recognition",
+				"biometric"
+			]
+		},
+		{
+			"id": 8,
+			"term": "Proxy Means Test",
+			"slug": "proxy-means-test",
+			"definition": "A statistical method using observable household characteristics to estimate welfare levels for targeting social programs.",
+			"extended_content": "PMT uses easily verifiable indicators (housing quality, assets, education) as proxies for income or consumption, which are harder to measure. AI/ML enhances traditional PMT by:\n\n- Handling more variables simultaneously\n- Finding non-linear relationships\n- Updating models as new data becomes available\n\n**Strengths**: Cost-effective, reduces gaming\n**Weaknesses**: Exclusion errors, may miss transient poverty\n\nRelated concepts: targeting, means testing, poverty prediction",
+			"category": "methodology",
+			"synonyms": [
+				"PMT",
+				"Proxy Means Testing"
+			],
+			"related_terms": [
+				"targeting",
+				"machine-learning",
+				"poverty-prediction"
+			]
+		},
+		{
+			"id": 9,
+			"term": "Human-in-the-Loop",
+			"slug": "human-in-the-loop",
+			"definition": "An AI oversight model where humans review and approve every decision before it takes effect.",
+			"extended_content": "In HITL systems, AI provides recommendations or preliminary decisions, but a human must confirm before action. This provides maximum oversight but may reduce efficiency gains from automation.\n\n**Best suited for**:\n- High-stakes decisions affecting eligibility\n- Cases where AI confidence is low\n- Initial deployment phases\n\n**Trade-offs**:\n- Higher accuracy through human judgment\n- Slower processing\n- Requires trained human reviewers",
+			"category": "governance",
+			"synonyms": null,
+			"related_terms": [
+				"human-on-the-loop",
+				"human-out-of-the-loop",
+				"ai-oversight"
+			]
+		},
+		{
+			"id": 10,
+			"term": "Human-on-the-Loop",
+			"slug": "human-on-the-loop",
+			"definition": "An AI oversight model where humans monitor AI operations and can intervene when needed, but do not review every decision.",
+			"extended_content": "HOTL allows AI to operate autonomously for routine cases while humans focus on exceptions, edge cases, and system monitoring.\n\n**Implementation approaches**:\n- Exception-based review (AI flags uncertain cases)\n- Random sampling for quality assurance\n- Dashboard monitoring of aggregate outcomes\n\n**Best suited for**:\n- High-volume, lower-stakes decisions\n- Well-tested AI systems with proven accuracy",
+			"category": "governance",
+			"synonyms": null,
+			"related_terms": [
+				"human-in-the-loop",
+				"human-out-of-the-loop",
+				"ai-oversight"
+			]
+		},
+		{
+			"id": 11,
+			"term": "Human-out-of-the-Loop",
+			"slug": "human-out-of-the-loop",
+			"definition": "An AI oversight model where systems operate autonomously with only periodic human audits.",
+			"extended_content": "HOOTL is appropriate only when AI decisions are low-risk, reversible, or have strong safeguards. In social protection, this is rare for eligibility decisions but may apply to:\n- Automated payment scheduling\n- Routine data validation\n- Low-risk process automation\n\n**Requirements**:\n- Comprehensive testing before deployment\n- Regular algorithmic audits\n- Clear accountability frameworks\n- Robust appeals processes",
+			"category": "governance",
+			"synonyms": null,
+			"related_terms": [
+				"human-in-the-loop",
+				"human-on-the-loop",
+				"ai-oversight"
+			]
+		},
+		{
+			"id": 13,
+			"term": "Explainability",
+			"slug": "explainability",
+			"definition": "The ability to understand and communicate how an AI system makes decisions.",
+			"extended_content": "Explainability is crucial for:\n- **Accountability**: Understanding why a decision was made\n- **Appeals**: Beneficiaries challenging decisions\n- **Trust**: Building confidence in automated systems\n- **Debugging**: Identifying and fixing errors\n\n**Levels of explainability**:\n- Global: Overall model behavior\n- Local: Individual decision explanations\n\n**Techniques**: SHAP values, LIME, feature importance, decision rules",
+			"category": "governance",
+			"synonyms": null,
+			"related_terms": [
+				"transparency",
+				"interpretability",
+				"black-box"
+			]
+		},
+		{
+			"id": 14,
+			"term": "Data Protection",
+			"slug": "data-protection",
+			"definition": "Legal and technical measures to safeguard personal information collected and processed by AI systems.",
+			"extended_content": "Key principles in social protection contexts:\n\n- **Purpose limitation**: Data used only for stated purposes\n- **Data minimization**: Collect only necessary information\n- **Storage limitation**: Retain only as long as needed\n- **Security**: Protect against unauthorized access\n- **Consent**: Informed agreement where applicable\n\n**Relevant frameworks**: GDPR, national data protection laws, sector-specific regulations",
+			"category": "governance",
+			"synonyms": null,
+			"related_terms": [
+				"privacy",
+				"gdpr",
+				"data-minimization"
+			]
+		},
+		{
+			"id": 15,
+			"term": "Social Protection",
+			"slug": "social-protection",
+			"definition": "Public interventions to help individuals, households, and communities manage risk and reduce poverty.",
+			"extended_content": "Social protection encompasses three main pillars:\n\n1. **Social Assistance**: Non-contributory transfers (cash transfers, food assistance)\n2. **Social Insurance**: Contributory schemes (pensions, health insurance, unemployment benefits)\n3. **Labor Market Programs**: Employment services, training, job creation\n\nAI is increasingly used across all pillars for targeting, enrollment, delivery, and management.",
+			"category": "social_protection",
+			"synonyms": null,
+			"related_terms": [
+				"social-assistance",
+				"social-insurance",
+				"targeting"
+			]
+		},
+		{
+			"id": 16,
+			"term": "Social Assistance",
+			"slug": "social-assistance",
+			"definition": "Non-contributory transfers provided by government to individuals or households, typically targeting the poor or vulnerable.",
+			"extended_content": "Examples include:\n- **Cash transfers**: Conditional and unconditional\n- **In-kind transfers**: Food, vouchers\n- **Fee waivers**: Health, education\n\nAI applications:\n- Targeting and eligibility determination\n- Beneficiary registration\n- Payment delivery optimization\n- Fraud detection",
+			"category": "social_protection",
+			"synonyms": null,
+			"related_terms": [
+				"cash-transfer",
+				"targeting",
+				"social-protection"
+			]
+		},
+		{
+			"id": 18,
+			"term": "Inclusion Error",
+			"slug": "inclusion-error",
+			"definition": "When non-eligible individuals or households receive benefits they should not receive.",
+			"extended_content": "Also called \"leakage\" or \"Type I error\" in targeting.\n\n**Causes**:\n- Inaccurate targeting models\n- Data manipulation or fraud\n- Outdated eligibility information\n- Administrative errors\n\n**AI can help reduce inclusion errors through**:\n- Better prediction models\n- Fraud detection\n- Real-time data verification\n- Cross-referencing multiple data sources",
+			"category": "methodology",
+			"synonyms": null,
+			"related_terms": [
+				"exclusion-error",
+				"targeting",
+				"fraud-detection"
+			]
+		},
+		{
+			"id": 19,
+			"term": "Exclusion Error",
+			"slug": "exclusion-error",
+			"definition": "When eligible individuals or households do not receive benefits they should receive.",
+			"extended_content": "Also called \"undercoverage\" or \"Type II error\" in targeting.\n\n**Causes**:\n- Overly strict eligibility criteria\n- Barriers to enrollment (documentation, access)\n- Model bias against certain groups\n- Lack of awareness\n\n**More concerning than inclusion errors** as they deny support to those in need. AI systems must be carefully designed and audited to minimize exclusion errors.",
+			"category": "methodology",
+			"synonyms": null,
+			"related_terms": [
+				"inclusion-error",
+				"targeting",
+				"algorithmic-bias"
+			]
+		},
+		{
+			"id": 20,
+			"term": "Beneficiary Registry",
+			"slug": "beneficiary-registry",
+			"definition": "A database containing information on individuals and households receiving social protection benefits.",
+			"extended_content": "Modern registries (sometimes called Social Registries) serve as:\n- Single source of truth for beneficiary data\n- Platform for eligibility determination\n- Foundation for program coordination\n\n**AI applications**:\n- Data quality checks and deduplication\n- Dynamic eligibility updates\n- Cross-program coordination\n- Fraud detection through pattern analysis",
+			"category": "social_protection",
+			"synonyms": null,
+			"related_terms": [
+				"social-registry",
+				"targeting",
+				"enrollment"
+			]
+		},
+		{
+			"id": 22,
+			"term": "L0 Delivery Function",
+			"slug": "l0-delivery-function",
+			"definition": "The highest level of the DCI classification for AI use cases in social protection.",
+			"extended_content": "L0 represents the four core functions in the delivery chain:\n\n- **Assess**: Where AI helps determine who is eligible\n- **Enrol**: Where AI supports registration processes\n- **Provide**: Where AI optimizes benefit delivery\n- **Manage**: Where AI aids program oversight\n\nEach L0 function has associated L1 clusters and L2 specific typologies.",
+			"category": "framework",
+			"synonyms": null,
+			"related_terms": [
+				"l1-functional-cluster",
+				"l2-typology",
+				"delivery-chain"
+			]
+		},
+		{
+			"id": 23,
+			"term": "L1 Functional Cluster",
+			"slug": "l1-functional-cluster",
+			"definition": "The second level of the DCI classification, grouping similar AI applications within each delivery function.",
+			"extended_content": "L1 provides more specificity within each L0 function. For example, within \"Assess\":\n- Eligibility determination\n- Needs assessment\n- Risk profiling\n\nL1 clusters help organize the diversity of AI applications within each broad function.",
+			"category": "framework",
+			"synonyms": null,
+			"related_terms": [
+				"l0-delivery-function",
+				"l2-typology"
+			]
+		},
+		{
+			"id": 24,
+			"term": "L2 Typology Element",
+			"slug": "l2-typology",
+			"definition": "The most specific level of the DCI classification, describing particular AI application types.",
+			"extended_content": "L2 provides detailed categorization. Each L2 element includes:\n- Unique code (e.g., 1.1.1)\n- Descriptive title\n- Definition\n- Examples\n\nL2 elements enable precise comparison of AI applications across countries and programs.",
+			"category": "framework",
+			"synonyms": null,
+			"related_terms": [
+				"l1-functional-cluster",
+				"l0-delivery-function"
+			]
+		},
+		{
+			"id": 1,
+			"term": "Machine Learning",
+			"slug": "machine-learning",
+			"definition": "A subset of artificial intelligence that enables systems to learn and improve from experience without being explicitly programmed.",
+			"extended_content": "Machine learning algorithms build mathematical models based on training data to make predictions or decisions. In social protection, ML is commonly used for poverty prediction, fraud detection, and beneficiary targeting.\n\nTypes of machine learning:\n- **Supervised learning**: Learning from labeled examples (e.g., predicting eligibility based on historical decisions)\n- **Unsupervised learning**: Finding patterns in unlabeled data (e.g., clustering similar beneficiary profiles)\n- **Reinforcement learning**: Learning through trial and error (less common in social protection)",
+			"category": "ai_technique",
+			"synonyms": [
+				"ML",
+				"Statistical Learning"
+			],
+			"related_terms": [
+				"deep-learning",
+				"neural-network",
+				"random-forest",
+				"supervised-learning",
+				"gradient-boosting",
+				"proxy-means-test"
+			]
+		},
+		{
+			"id": 12,
+			"term": "Algorithmic Bias",
+			"slug": "algorithmic-bias",
+			"definition": "Systematic errors in AI systems that create unfair outcomes for certain groups.",
+			"extended_content": "Bias can enter AI systems through:\n\n1. **Training data bias**: Historical discrimination encoded in data\n2. **Selection bias**: Non-representative samples\n3. **Measurement bias**: Proxies that correlate with protected characteristics\n4. **Aggregation bias**: Models that work differently for subgroups\n\n**In social protection context**:\n- PMT models may underpredict poverty in certain regions\n- Facial recognition may have higher error rates for some demographics\n- Language models may not serve minority language speakers equally\n\n**Mitigation strategies**: Bias audits, fairness constraints, diverse training data, disaggregated testing",
+			"category": "risk",
+			"synonyms": null,
+			"related_terms": [
+				"fairness",
+				"discrimination",
+				"ai-ethics",
+				"exclusion-error"
+			]
+		},
+		{
+			"id": 21,
+			"term": "Delivery Chain",
+			"slug": "delivery-chain",
+			"definition": "The sequence of functions involved in providing social protection benefits to individuals, from assessment through payment.",
+			"extended_content": "The DCI framework identifies four main delivery functions:\n\n1. **Assess**: Determining eligibility and needs\n2. **Enrol**: Registration and enrollment\n3. **Provide**: Benefit and service delivery\n4. **Manage**: Program oversight and management\n\nEach function can involve AI at different levels of automation and decision-making.",
+			"category": "framework",
+			"synonyms": null,
+			"related_terms": [
+				"assess",
+				"enrol",
+				"provide",
+				"manage",
+				"l0-delivery-function"
+			]
+		},
+		{
+			"id": 17,
+			"term": "Targeting",
+			"slug": "targeting",
+			"definition": "The process of identifying and selecting individuals or households eligible for social protection benefits.",
+			"extended_content": "Targeting methods:\n\n1. **Means testing**: Direct income/asset verification\n2. **Proxy means testing**: Using observable characteristics\n3. **Categorical**: Based on demographics (age, disability)\n4. **Geographic**: Based on location\n5. **Community-based**: Local committees select beneficiaries\n6. **Self-targeting**: Program design attracts only intended beneficiaries\n\nAI primarily enhances means testing and PMT approaches through improved prediction models.",
+			"category": "methodology",
+			"synonyms": null,
+			"related_terms": [
+				"proxy-means-test",
+				"eligibility",
+				"inclusion-error",
+				"exclusion-error",
+				"social-protection",
+				"social-assistance",
+				"beneficiary-registry"
+			]
+		}
+	]
+}
